@@ -1,0 +1,44 @@
+/Users/fernandogonzalez/Project253E06/src253E06/Application253E06/bin/Debug/net9.0/Application253E06.deps.json
+/Users/fernandogonzalez/Project253E06/src253E06/Application253E06/bin/Debug/net9.0/Application253E06.dll
+/Users/fernandogonzalez/Project253E06/src253E06/Application253E06/bin/Debug/net9.0/Application253E06.pdb
+/Users/fernandogonzalez/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandogonzalez/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.AssemblyInfoInputs.cache
+/Users/fernandogonzalez/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.AssemblyInfo.cs
+/Users/fernandogonzalez/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.csproj.CoreCompileInputs.cache
+/Users/fernandogonzalez/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.dll
+/Users/fernandogonzalez/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/refint/Application253E06.dll
+/Users/fernandogonzalez/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.pdb
+/Users/fernandogonzalez/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/ref/Application253E06.dll
+C:/Users/ferna/Project253E06/src253E06/Application253E06/bin/Debug/net9.0/Application253E06.deps.json
+C:/Users/ferna/Project253E06/src253E06/Application253E06/bin/Debug/net9.0/Application253E06.dll
+C:/Users/ferna/Project253E06/src253E06/Application253E06/bin/Debug/net9.0/Application253E06.pdb
+C:/Users/ferna/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/ferna/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.AssemblyInfoInputs.cache
+C:/Users/ferna/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.AssemblyInfo.cs
+C:/Users/ferna/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.csproj.CoreCompileInputs.cache
+C:/Users/ferna/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.dll
+C:/Users/ferna/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/refint/Application253E06.dll
+C:/Users/ferna/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.pdb
+C:/Users/ferna/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/ref/Application253E06.dll
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/Application253E06/bin/Debug/net9.0/Application253E06.deps.json
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/Application253E06/bin/Debug/net9.0/Application253E06.dll
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/Application253E06/bin/Debug/net9.0/Application253E06.pdb
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.AssemblyInfoInputs.cache
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.AssemblyInfo.cs
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.csproj.CoreCompileInputs.cache
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.dll
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/refint/Application253E06.dll
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.pdb
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/ref/Application253E06.dll
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/Application253E06/bin/Debug/net9.0/Application253E06.deps.json
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/Application253E06/bin/Debug/net9.0/Application253E06.dll
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/Application253E06/bin/Debug/net9.0/Application253E06.pdb
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.AssemblyInfoInputs.cache
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.AssemblyInfo.cs
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.csproj.CoreCompileInputs.cache
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.dll
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/refint/Application253E06.dll
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/Application253E06.pdb
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/Application253E06/obj/Debug/net9.0/ref/Application253E06.dll

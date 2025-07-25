@@ -1,0 +1,131 @@
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/bin/Debug/net9.0/appsettings.Development.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/bin/Debug/net9.0/appsettings.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/bin/Debug/net9.0/WebApp253E06.staticwebassets.endpoints.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/bin/Debug/net9.0/WebApp253E06
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/bin/Debug/net9.0/WebApp253E06.deps.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/bin/Debug/net9.0/WebApp253E06.runtimeconfig.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/bin/Debug/net9.0/WebApp253E06.dll
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/bin/Debug/net9.0/WebApp253E06.pdb
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/bin/Debug/net9.0/Application253E06.dll
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/bin/Debug/net9.0/Application253E06.pdb
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/WebApp253E06.csproj.AssemblyReference.cache
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/WebApp253E06.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/WebApp253E06.AssemblyInfoInputs.cache
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/WebApp253E06.AssemblyInfo.cs
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/WebApp253E06.csproj.CoreCompileInputs.cache
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/WebApp253E06.MvcApplicationPartsAssemblyInfo.cache
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/WebApp253E06.RazorAssemblyInfo.cache
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/WebApp253E06.RazorAssemblyInfo.cs
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/scopedcss/bundle/WebApp253E06.styles.css
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/staticwebassets.build.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/staticwebassets.development.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/staticwebassets/msbuild.WebApp253E06.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/staticwebassets/msbuild.WebApp253E06.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/staticwebassets/msbuild.build.WebApp253E06.props
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.WebApp253E06.props
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.WebApp253E06.props
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/staticwebassets.pack.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/WebApp25.7F969ED5.Up2Date
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/WebApp253E06.dll
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/refint/WebApp253E06.dll
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/WebApp253E06.pdb
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/WebApp253E06.genruntimeconfig.cache
+/Users/fernandogonzalez/Project253E06/src253E06/WebApp253E06/obj/Debug/net9.0/ref/WebApp253E06.dll
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/bin/Debug/net9.0/appsettings.Development.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/bin/Debug/net9.0/appsettings.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.staticwebassets.endpoints.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.deps.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.runtimeconfig.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.dll
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.pdb
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/bin/Debug/net9.0/Application253E06.dll
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/bin/Debug/net9.0/Application253E06.pdb
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.csproj.AssemblyReference.cache
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.AssemblyInfoInputs.cache
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.AssemblyInfo.cs
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.csproj.CoreCompileInputs.cache
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.MvcApplicationPartsAssemblyInfo.cache
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.RazorAssemblyInfo.cache
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.RazorAssemblyInfo.cs
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/scopedcss/bundle/WebApp253E06.styles.css
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets.build.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets.development.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets/msbuild.WebApp253E06.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets/msbuild.WebApp253E06.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets/msbuild.build.WebApp253E06.props
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.WebApp253E06.props
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.WebApp253E06.props
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets.pack.json
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp25.7F969ED5.Up2Date
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.dll
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/refint/WebApp253E06.dll
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.pdb
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.genruntimeconfig.cache
+/Users/fernandogonzalez/Project253E06/src253E06/WebUI/obj/Debug/net9.0/ref/WebApp253E06.dll
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/bin/Debug/net9.0/appsettings.Development.json
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/bin/Debug/net9.0/appsettings.json
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.staticwebassets.endpoints.json
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.exe
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.deps.json
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.runtimeconfig.json
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.dll
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.pdb
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/bin/Debug/net9.0/Application253E06.dll
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/bin/Debug/net9.0/Application253E06.pdb
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.csproj.AssemblyReference.cache
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.AssemblyInfoInputs.cache
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.AssemblyInfo.cs
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.csproj.CoreCompileInputs.cache
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.MvcApplicationPartsAssemblyInfo.cache
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.RazorAssemblyInfo.cache
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.RazorAssemblyInfo.cs
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/scopedcss/bundle/WebApp253E06.styles.css
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets.build.json
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets.build.json.cache
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets.development.json
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp25.7F969ED5.Up2Date
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.dll
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/refint/WebApp253E06.dll
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.pdb
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.genruntimeconfig.cache
+C:/Users/inaki/OneDrive/Documentos/IÑAKI/UNITEC/INGENIERÍA EN SISTEMAS COMPUTACIONALES/5° CUATRIMESTRE/INGENIERÍA EN SOFTWARE/Project253E06/src253E06/WebUI/obj/Debug/net9.0/ref/WebApp253E06.dll
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/bin/Debug/net9.0/appsettings.Development.json
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/bin/Debug/net9.0/appsettings.json
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.staticwebassets.endpoints.json
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.deps.json
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.runtimeconfig.json
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.dll
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/bin/Debug/net9.0/WebApp253E06.pdb
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/bin/Debug/net9.0/Application253E06.dll
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/bin/Debug/net9.0/Application253E06.pdb
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.csproj.AssemblyReference.cache
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.AssemblyInfoInputs.cache
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.AssemblyInfo.cs
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.csproj.CoreCompileInputs.cache
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.MvcApplicationPartsAssemblyInfo.cache
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.RazorAssemblyInfo.cache
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.RazorAssemblyInfo.cs
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/scopedcss/bundle/WebApp253E06.styles.css
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets.build.json
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets.development.json
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets/msbuild.WebApp253E06.Microsoft.AspNetCore.StaticWebAssets.props
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets/msbuild.WebApp253E06.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets/msbuild.build.WebApp253E06.props
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.WebApp253E06.props
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.WebApp253E06.props
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/staticwebassets.pack.json
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp25.7F969ED5.Up2Date
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.dll
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/refint/WebApp253E06.dll
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.pdb
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/WebApp253E06.genruntimeconfig.cache
+/Volumes/HYUNDAI/Ing. Software /PROYECTO FINAL/Project253E06/src253E06/WebUI/obj/Debug/net9.0/ref/WebApp253E06.dll

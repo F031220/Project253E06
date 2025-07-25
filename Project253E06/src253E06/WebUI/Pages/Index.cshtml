@@ -1,0 +1,17 @@
+@page
+
+@{
+    double a = 5;
+    double b = 3;
+    double semieje = 5;
+    double altura = 10;
+    double perimetro = Application.Figura253E06.Perimetro(a, b);
+    double area = Application.Figura253E06.Area(a, b);
+    double volumen = Application.Figura253E06.Area(area,altura);
+}
+
+El perímetro de un Elipse de @(semieje)cm por semieje es @(perimetro)cm
+<br/>
+El área de un Elipse de @(semieje)cm por semieje es @(area)cm2
+<br/>
+El volumen un Elipse con un área de la base de @(area)cm2 y @(altura)cm de altura es @(volumen)cm3
